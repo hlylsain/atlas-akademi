@@ -1,0 +1,165 @@
+.section {
+  padding: clamp(64px, 9vw, 112px) 0;
+  background: var(--print-tint);
+  border-top: 1px solid #ecc9d4;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(36px, 6vw, 80px);
+  align-items: start;
+}
+
+.title {
+  font-size: var(--fs-xl);
+  max-width: 14ch;
+  margin-bottom: 16px;
+}
+
+.lead {
+  font-size: var(--fs-md);
+  color: var(--ink-soft);
+  line-height: 1.55;
+  max-width: 30em;
+  margin-bottom: 32px;
+}
+
+.contact {
+  margin: 0;
+  display: grid;
+  gap: 0;
+}
+
+.contact div {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid #e6c3cf;
+}
+
+.contact dt {
+  color: var(--ink-soft);
+}
+
+.contact dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.formWrap {
+  background: #fff;
+  border-radius: 10px;
+  padding: clamp(22px, 4vw, 36px);
+  border: 1px solid #ecc9d4;
+}
+
+.form {
+  display: grid;
+  gap: 18px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field span,
+.who legend {
+  font-weight: 700;
+  font-size: var(--fs-sm);
+}
+
+.field input,
+.field select {
+  font: inherit;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1.5px solid #c9cfd9;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--ink);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--print-tint);
+}
+
+.field [aria-invalid="true"] {
+  border-color: var(--print);
+}
+
+.field em,
+.checkErr {
+  font-style: normal;
+  font-size: var(--fs-sm);
+  color: var(--print);
+  font-weight: 500;
+}
+
+.checkErr {
+  margin-top: -10px;
+}
+
+.who {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.who legend {
+  margin-bottom: 8px;
+  padding: 0;
+}
+
+.who label,
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.who input,
+.check input {
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  accent-color: var(--print);
+  flex: none;
+}
+
+.check span {
+  font-size: var(--fs-sm);
+  color: var(--ink-soft);
+}
+
+.done h3 {
+  font-size: var(--fs-lg);
+  margin-bottom: 10px;
+}
+
+.done p {
+  color: var(--ink-soft);
+  margin-bottom: 22px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

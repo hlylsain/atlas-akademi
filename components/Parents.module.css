@@ -1,0 +1,148 @@
+.section {
+  padding: clamp(64px, 9vw, 112px) 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(36px, 6vw, 80px);
+  align-items: center;
+}
+
+.title {
+  font-size: var(--fs-xl);
+  margin-bottom: 18px;
+  max-width: 14ch;
+}
+
+.copy > p {
+  color: var(--ink-soft);
+  font-size: var(--fs-md);
+  line-height: 1.55;
+  max-width: 32em;
+}
+
+.points {
+  list-style: none;
+  padding: 0;
+  margin: 26px 0 32px;
+}
+
+.points li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 500;
+}
+
+.points li:first-child {
+  border-top: 1px solid var(--rule);
+}
+
+.report {
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 26px 28px 20px;
+  box-shadow: 0 1px 0 var(--rule), 0 24px 48px -32px rgba(26, 36, 51, 0.45);
+}
+
+.rHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 16px;
+  margin-bottom: 4px;
+  border-bottom: 2px solid var(--print);
+}
+
+.rHead h3 {
+  font-size: var(--fs-md);
+  letter-spacing: -0.01em;
+}
+
+.rHead p {
+  font-size: var(--fs-sm);
+  color: var(--ink-soft);
+}
+
+.week {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--print);
+  background: var(--print-tint);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--ink-soft);
+  padding: 12px 8px 8px 0;
+}
+
+.table td {
+  padding: 11px 8px 11px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.table td:nth-child(2) {
+  color: var(--ink-soft);
+}
+
+.up,
+.down {
+  margin-left: 10px;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.up {
+  color: #1d7a55;
+}
+
+.down {
+  color: var(--print);
+}
+
+.extra {
+  margin: 8px 0 0;
+  display: grid;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+}
+
+.extra dt {
+  font-size: var(--fs-sm);
+  color: var(--ink-soft);
+}
+
+.extra dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.sample {
+  margin-top: 16px;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .report {
+    padding: 20px 16px 16px;
+  }
+}

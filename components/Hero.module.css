@@ -1,0 +1,106 @@
+.hero {
+  padding: clamp(48px, 8vw, 96px) 0 clamp(48px, 6vw, 72px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(36px, 6vw, 72px);
+  align-items: center;
+}
+
+.place {
+  font-weight: 500;
+  color: var(--print);
+  margin-bottom: 18px;
+}
+
+.title {
+  font-size: var(--fs-2xl);
+  max-width: 13ch;
+  margin-bottom: 24px;
+}
+
+.lead {
+  font-size: var(--fs-md);
+  color: var(--ink-soft);
+  max-width: 34em;
+  line-height: 1.55;
+  margin-bottom: 34px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.groups {
+  background: var(--paper-2);
+  border-block: 1px solid var(--rule);
+  padding: 36px 0 30px;
+}
+
+.groupsTitle {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-base);
+}
+
+.table th {
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--fs-sm);
+  color: var(--ink-soft);
+  padding: 8px 12px 8px 0;
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.table td {
+  padding: 14px 12px 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.table td:first-child {
+  font-weight: 700;
+}
+
+.table td:last-child {
+  color: var(--print);
+  font-weight: 500;
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .table thead {
+    display: none;
+  }
+  .table tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .table td {
+    border: 0;
+    padding: 2px 0;
+  }
+  .table td:first-child {
+    grid-column: 1 / -1;
+  }
+  .table td:nth-child(2) {
+    color: var(--ink-soft);
+  }
+}

@@ -1,0 +1,133 @@
+.section {
+  background: var(--steel);
+  color: #e6edf4;
+  padding: clamp(64px, 9vw, 112px) 0;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.title {
+  color: #fff;
+  font-size: var(--fs-xl);
+  max-width: 16ch;
+}
+
+.head p {
+  color: #c4d2e0;
+  font-size: var(--fs-md);
+  line-height: 1.55;
+  max-width: 34em;
+}
+
+.steps {
+  list-style: none;
+  margin: 0 0 64px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  border-top: 1px solid #4b6886;
+}
+
+.steps li {
+  padding: 24px 22px 0 0;
+}
+
+.n {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.steps h3 {
+  color: #fff;
+  font-size: var(--fs-md);
+  margin-bottom: 6px;
+}
+
+.steps p {
+  color: #c4d2e0;
+  font-size: var(--fs-base);
+}
+
+.countries {
+  background: #fff;
+  color: var(--ink);
+  border-radius: 10px;
+  padding: clamp(24px, 4vw, 40px);
+  display: grid;
+  grid-template-columns: 220px 1fr auto;
+  gap: 28px;
+  align-items: start;
+}
+
+.cTitle {
+  font-size: var(--fs-lg);
+}
+
+.countries ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 32px;
+}
+
+.countries li strong {
+  display: block;
+  font-size: var(--fs-md);
+}
+
+.countries li span {
+  color: var(--ink-soft);
+  font-size: var(--fs-base);
+}
+
+.btn {
+  background: var(--steel);
+  color: #fff;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background: #223a52;
+}
+
+@media (max-width: 1000px) {
+  .steps {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 28px;
+  }
+  .countries {
+    grid-template-columns: 1fr;
+  }
+  .btn {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 700px) {
+  .head {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .countries ul {
+    grid-template-columns: 1fr;
+  }
+}
